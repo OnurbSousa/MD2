@@ -1,0 +1,127 @@
+/*css reset*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Verdana, Geneva, Tahoma, Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    color: #140202;
+    background-color: #fde06025;
+    
+}
+
+header {
+    padding: 20px;
+    background: linear-gradient(#427CAB, #FDE060 );
+    color: white;
+    text-align: center;
+
+}
+
+header h1 {
+    font-size: 20px;
+    margin: 10px;
+}
+
+header p {
+    font-size: 14px;
+    margin: 5px;
+}
+
+section {
+    padding: 20px;
+    margin: 10px auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+}
+
+section h2  {
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+article {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+article ul li{
+    display:list-item;
+    list-style-position: inside;
+    
+
+}
+    
+article a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #427CAB;
+}
+
+article a:hover {
+    color: #FDE060;
+}
+
+main h2 {
+    text-align: center;
+}
+form {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+from input ,textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-sizing: border-box;
+
+}
+
+form button {
+    margin-top: 10px;
+    padding: 10px;
+    width: 100%;
+    background-color: #acaf501e;
+    color:#140202;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+form button:hover{
+    background-color: #4ca049;
+}
+
+footer {
+    color: #838285;
+    text-align: center;
+
+}
+
+footer a {
+    text-decoration: none;
+    color: #427CAB;
+}
+
+footer a:hover{
+    text-decoration:underline;
+}
+
+
